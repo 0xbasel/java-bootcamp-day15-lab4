@@ -90,22 +90,22 @@ public class Main {
     }
 
     public static void printCircleDetails(Circle circle) {
-        System.out.println("Radius: " + circle.getRadius());
-        System.out.println("Area calculation: " + circle.calculateArea());
-        System.out.println("Circumferences calculation: " + circle.calculateCircumference());
+        System.out.println("Radius: " + String.format("%.2f", circle.getRadius()));
+        System.out.println("Area calculation: " + String.format("%.2f", circle.calculateArea()));
+        System.out.println("Circumferences calculation: " + String.format("%.2f", circle.calculateCircumference()));
     }
 
     public static void printRectangleDetails(Rectangle rectangle) {
-        System.out.println("Height: " + rectangle.getHeight());
-        System.out.println("Width: " + rectangle.getWidth());
-        System.out.println("Area calculation: " + rectangle.calculateArea());
-        System.out.println("Perimeter calculation: " + rectangle.calculateCircumference());
+        System.out.println("Height: " + String.format("%.2f", rectangle.getHeight()));
+        System.out.println("Width: " + String.format("%.2f", rectangle.getWidth()));
+        System.out.println("Area calculation: " + String.format("%.2f", rectangle.calculateArea()));
+        System.out.println("Perimeter calculation: " + String.format("%.2f", rectangle.calculateCircumference()));
     }
 
     public static void printTriangleDetails(Triangle triangle) {
-        System.out.println("Height: " + triangle.getHeight());
-        System.out.println("Base: " + triangle.getBase());
-        System.out.println("Area calculation: " + triangle.calculateArea());
-        System.out.println("Perimeter calculation: " + triangle.calculateCircumference());
+        System.out.println("Height: " + String.format("%.2f", triangle.getHeight()));
+        System.out.println("Base: " + String.format("%.2f", triangle.getBase()));
+        System.out.println("Area calculation: " + String.format("%.2f", triangle.calculateArea()));
+        System.out.println("Perimeter calculation: " + String.format("%.2f", triangle.calculateCircumference()));
     }
 }
